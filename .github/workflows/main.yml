@@ -36,7 +36,14 @@ jobs:
       - name: Build aplikasi
         env:
           VITE_BASE_PATH: ${{ steps.pages.outputs.base_path || '/' }}
-        run: npm run build
+        run: |
+          BP="${{ steps.pages.outputs.base_path }}"
+          case "$BP" in
+            "") BP="/" ;;
+            */) ;;
+            *) BP="$BP/" ;;
+          esac
+          npm run build -- --base="$BP"
 
       - name: Unggah hasil build ke GitHub Pages
         uses: actions/upload-pages-artifact@v3
