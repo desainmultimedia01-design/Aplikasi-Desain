@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E40AF" />
+      <stop offset="55%" stop-color="#1D4ED8" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24" />
+      <stop offset="100%" stop-color="#EA580C" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <!-- Main white frame card -->
+  <rect x="114" y="96" width="284" height="320" rx="34" fill="#FFFFFF" />
+  <!-- Top photo area -->
+  <rect x="142" y="124" width="228" height="176" rx="20" fill="#DBEAFE" />
+  <!-- Sun accent circle -->
+  <circle cx="316" cy="172" r="24" fill="url(#accent)" />
+  <!-- Stylized mountain/activity horizon -->
+  <path d="M142 264 L212 198 L266 250 L306 214 L370 268 L370 280 C370 291 361 300 350 300 L162 300 C151 300 142 291 142 280 Z" fill="#1D4ED8" />
+  <!-- Bottom caption lines inside poster frame -->
+  <rect x="142" y="324" width="164" height="22" rx="11" fill="#0F172A" />
+  <rect x="142" y="358" width="112" height="16" rx="8" fill="#64748B" />
+  <!-- Small orange badge accent bottom right -->
+  <circle cx="348" cy="349" r="20" fill="url(#accent)" />
+</svg>

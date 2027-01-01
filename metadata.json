@@ -1,0 +1,6 @@
+{
+  "name": "BingkaiPost",
+  "description": "Studio template Instagram siap pakai untuk petugas media sosial: impor foto kegiatan, atur nama dan tanggal kegiatan, lalu unduh dalam resolusi tinggi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
